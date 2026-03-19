@@ -1,0 +1,152 @@
+.products-section {
+  padding: 80px 8%;
+  background: #ffffff;
+  text-align: center;
+}
+
+/* TITLE */
+.products-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #072b3a;
+  margin-bottom: 10px;
+}
+
+.products-subtitle {
+  font-size: 15px;
+  color: #475569;
+  max-width: 720px;
+  margin: 0 auto 60px;
+  line-height: 1.6;
+}
+
+/* GRID */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+/* CARD */
+.product-card {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(2,6,23,0.08);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+/* IMAGE PLACEHOLDER */
+.product-img-placeholder {
+  height: 220px;                 /* 🔥 updated */
+  background: linear-gradient(135deg, #f1f5f9, #e5e7eb);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;              /* 🔥 added */
+}
+
+/* 🔥 IMAGE FIX */
+.product-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: 0.3s ease;
+}
+
+/* 🔥 HOVER ZOOM */
+.product-card:hover .product-img {
+  transform: scale(1.05);
+}
+
+/* CONTENT */
+.product-content {
+  padding: 18px;
+  text-align: left;
+}
+
+.product-content h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #072b3a;
+}
+
+.product-desc {
+  font-size: 13px;
+  color: #475569;
+  margin: 10px 0 12px;
+  line-height: 1.5;
+}
+
+/* TAGS */
+.tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.tag {
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.green { background: #dcfce7; color: #166534; }
+.blue { background: #dbeafe; color: #1e40af; }
+.orange { background: #ffedd5; color: #9a3412; }
+
+/* PRICE */
+.price-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.price {
+  font-size: 16px;
+  font-weight: 700;
+  color: #072b3a;
+}
+
+.weight {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* BUTTON */
+.buy-btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #1e1b4b;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.buy-btn:hover {
+  background: #312e81;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+}

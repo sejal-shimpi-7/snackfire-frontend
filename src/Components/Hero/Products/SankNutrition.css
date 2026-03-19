@@ -1,0 +1,60 @@
+.nutrition-container {
+  background: #f5efe6;
+  padding: 50px 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.nutrition-container h2 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.nutrition-container span {
+  color: orange;
+}
+
+.subtitle {
+  color: #6b7280;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+/* CARDS LAYOUT */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+/* CARD STYLE */
+.card {
+  background: white;
+  width: 320px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+.card h4 {
+  color: red;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+/* ROW STYLE */
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.row:last-child {
+  border-bottom: none;
+}

@@ -1,0 +1,121 @@
+.categories-section {
+  background: #efe8c3;
+  padding: 80px 8% 0;
+  text-align: center;
+  position: relative;   /* 🔥 important */
+  overflow-x: hidden;   /* 🔥 important */
+}
+
+/* TITLE */
+.categories-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #072b3a;
+  margin-bottom: 10px;
+}
+
+.categories-subtitle {
+  font-size: 16px;
+  color: #334155;
+  margin-bottom: 60px;
+}
+
+/* GRID */
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 50px 30px;
+  justify-items: center;
+  margin-bottom: 50px;
+}
+
+/* CARD */
+.category-card {
+  text-align: center;
+}
+
+/* ICON */
+.category-icon {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 5px solid white;
+  margin-bottom: 14px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category-icon span {
+  font-size: 38px;
+}
+
+/* HOVER */
+.category-card:hover .category-icon {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* CATEGORY TITLE + BROWN LINE */
+.category-card h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #072b3a;
+  margin-bottom: 6px;
+  position: relative;
+}
+
+.category-card h4::after {
+  content: "";
+  display: block;
+  width: 32px;
+  height: 3px;
+  background: #7c3f00;
+  margin: 6px auto 0;
+  border-radius: 2px;
+}
+
+/* FLAVORS */
+.category-card p {
+  font-size: 13px;
+  color: #475569;
+}
+
+/* BUTTON */
+.view-all-btn {
+  background: #072b3a;
+  color: #fff;
+  padding: 14px 26px;
+  border-radius: 12px;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+/* 🔥 CATEGORY BOTTOM STRIP */
+.categories-strip {
+  background: #4a2c1a;
+  color: #ffffff;
+
+  width: 100%;
+  padding: 12px 10px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+
+  text-align: center;
+  margin-top: 30px;     /* button पासून gap */
+}
+
+@media (max-width: 640px) {
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .categories-strip {
+    font-size: 12px;
+  }
+}
